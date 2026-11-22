@@ -2,7 +2,7 @@
 
 <img src="public/SFF-Logo.png" alt="Voicey Bot logo" width="200" />
 
-# Scratch For Fluxer - Visual Block Programming tool for Fluxer bots
+# FluxBot - Visual Block Programming tool for Fluxer bots
 
 Drag blocks like you would in Scratch, read the real Python they write, then run your bot. Made for people learning the Fluxer bot API with fluxer.py.
 
