@@ -18,7 +18,7 @@
       <a class="header-link{% if page == 'docs' %} is-current{% endif %}" href="/docs" aria-label="Docs"{% if page == 'docs' %} aria-current="page"{% endif %}>{{ icon("book-open-text") }}<span>Docs</span></a>
       <a class="header-link header-link-changelog{% if page == 'changelog' %} is-current{% endif %}" href="/changelog" aria-label="Changelog"{% if page == 'changelog' %} aria-current="page"{% endif %}>{{ icon("clock-counter-clockwise") }}<span>Changelog</span></a>
       {% if user %}
-        <a class="btn btn-secondary btn-sm" href="/bots">{{ icon("robot") }}<span>My bots</span></a>
+        <a class="btn btn-secondary btn-sm" href="/bots">{{ icon("robot") }}<span>My Applications</span></a>
         <details class="menu">
           <summary aria-label="Account menu">
             <img class="avatar" src="{{ user.avatar_url }}" alt="" width="32" height="32" referrerpolicy="no-referrer" decoding="async" data-fallback>
@@ -27,7 +27,7 @@
           </summary>
           <div class="menu-panel">
             <div class="menu-head">Logged in as <strong>{{ user.display_name }}</strong>@{{ user.username }}</div>
-            <a class="menu-item" href="/bots">{{ icon("robot") }}<span>My bots</span></a>
+            <a class="menu-item" href="/bots">{{ icon("robot") }}<span>My Applications</span></a>
             <a class="menu-item" href="{{ fluxer_web_url }}" target="_blank" rel="noopener noreferrer">{{ icon("arrow-square-out") }}<span>Open Fluxer</span></a>
             <form method="post" action="/auth/logout">
               <input type="hidden" name="csrf_token" value="{{ user.csrf }}">
