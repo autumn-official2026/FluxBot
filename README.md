@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="public/SFF-Logo.png" alt="Voicey Bot logo" width="200" />
+<img src="public/SFF-Logo.png" alt="" width="200" />
 
 # FluxBot - Visual Block Programming tool for Fluxer bots
 
